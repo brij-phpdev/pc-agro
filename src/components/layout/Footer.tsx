@@ -132,8 +132,8 @@ export const Footer: React.FC = () => {
                 <Phone size={15} className="text-pistachio flex-shrink-0 mt-0.5" />
                 <div>
                   <span className="text-[10px] uppercase font-bold text-fog/60 block">Direct Lines & WhatsApp</span>
-                  <a href="https://wa.me/917252000711?text=Hello%20PC%20Agro" target="_blank" rel="noopener noreferrer" className="text-fog font-semibold hover:text-pistachio transition-colors block text-pistachio/90">
-                    +91-7252000711 (WhatsApp)
+                  <a href="https://wa.me/917252000710?text=Hello%20PC%20Agro" target="_blank" rel="noopener noreferrer" className="text-fog font-semibold hover:text-pistachio transition-colors block text-pistachio/90">
+                    +91-7252000710 (WhatsApp)
                   </a>
                   <a href="tel:+918077429207" className="text-fog font-medium hover:text-pistachio transition-colors block">+91-8077429207</a>
                   <a href="tel:+919819982899" className="text-fog font-medium hover:text-pistachio transition-colors block">+91-9819982899</a>

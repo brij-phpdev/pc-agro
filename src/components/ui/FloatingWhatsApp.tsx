@@ -21,7 +21,7 @@ export const FloatingWhatsApp: React.FC = () => {
     setHasInteracted(true);
   };
 
-  const whatsappUrl = "https://wa.me/917252000711?text=Hello%20PC%20Agro%2C%20I%20would%20like%20to%20enquire%20about%20solar%20solutions";
+  const whatsappUrl = "https://wa.me/917252000710?text=Hello%20PC%20Agro%2C%20I%20would%20like%20to%20enquire%20about%20solar%20solutions";
 
   return (
     <div className="fixed bottom-5 right-5 sm:bottom-7 sm:right-7 z-40 flex flex-col items-end pointer-events-none select-none">
@@ -62,7 +62,7 @@ export const FloatingWhatsApp: React.FC = () => {
             className="mt-3 inline-flex items-center justify-center gap-1.5 w-full py-2 px-3 rounded-full bg-[#25D366] hover:bg-[#20ba5a] text-white font-bold text-xs shadow-sm transition-all"
           >
             <MessageCircle size={14} />
-            <span>Chat +91-7252000711</span>
+            <span>Chat +91-7252000710</span>
           </a>
         </div>
       )}
@@ -74,8 +74,8 @@ export const FloatingWhatsApp: React.FC = () => {
         rel="noopener noreferrer"
         onClick={() => setHasInteracted(true)}
         className="pointer-events-auto group relative w-14 h-14 sm:w-16 sm:h-16 rounded-full bg-[#25D366] hover:bg-[#20ba5a] text-white shadow-xl hover:shadow-2xl flex items-center justify-center transition-all duration-300 transform hover:scale-108 active:scale-95 focus:outline-none focus:ring-4 focus:ring-[#25D366]/40"
-        aria-label="Chat with PC Agro on WhatsApp at +91-7252000711"
-        title="WhatsApp: +91-7252000711"
+        aria-label="Chat with PC Agro on WhatsApp at +91-7252000710"
+        title="WhatsApp: +91-7252000710"
       >
         {/* Pulsing Aura Effect */}
         <span className="absolute inset-0 rounded-full bg-[#25D366] opacity-30 animate-ping group-hover:animate-none" />

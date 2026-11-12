@@ -281,13 +281,13 @@ export const CompactSolarCalculator: React.FC = () => {
                 </Link>
 
                 <a
-                  href={`https://wa.me/917252000711?text=${whatsappMessage}`}
+                  href={`https://wa.me/917252000710?text=${whatsappMessage}`}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="w-full inline-flex items-center justify-center gap-2 py-3 px-6 rounded-full bg-white/10 hover:bg-white/20 text-fog font-semibold text-xs border border-white/20 transition-all duration-200"
                 >
                   <MessageCircle size={15} className="text-[#25D366]" />
-                  <span>Send Estimate to WhatsApp (+91-7252000711)</span>
+                  <span>Send Estimate to WhatsApp (+91-7252000710)</span>
                 </a>
               </div>
 

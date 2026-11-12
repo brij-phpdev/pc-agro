@@ -232,13 +232,13 @@ export const ContactPage: React.FC = () => {
               </p>
               <div>
                 <a
-                  href="https://wa.me/917252000711?text=Hello%20PC%20Agro%2C%20I%20would%20like%20to%20discuss%20solar%20requirements"
+                  href="https://wa.me/917252000710?text=Hello%20PC%20Agro%2C%20I%20would%20like%20to%20discuss%20solar%20requirements"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="w-full inline-flex items-center justify-center gap-2 py-3.5 px-6 rounded-full bg-moss-green hover:bg-fog hover:text-moss-ink text-fog text-xs font-bold uppercase tracking-wider transition-colors shadow-soft"
                 >
                   <MessageCircle size={15} />
-                  <span>Chat on WhatsApp (+91-7252000711)</span>
+                  <span>Chat on WhatsApp (+91-7252000710)</span>
                 </a>
               </div>
             </div>
@@ -256,7 +256,7 @@ export const ContactPage: React.FC = () => {
                   </div>
                   <div>
                     <span className="text-[10px] font-bold uppercase tracking-wider text-moss-green block">Direct Lines & WhatsApp</span>
-                    <a href="tel:+917252000711" className="text-sm font-semibold text-moss-ink hover:text-moss-green transition-colors block">+91-7252000711 (WhatsApp / Direct)</a>
+                    <a href="tel:+917252000710" className="text-sm font-semibold text-moss-ink hover:text-moss-green transition-colors block">+91-7252000710 (WhatsApp / Direct)</a>
                     <a href="tel:+918077429207" className="text-sm font-semibold text-moss-ink hover:text-moss-green transition-colors block">+91-8077429207</a>
                     <a href="tel:+919819982899" className="text-sm font-semibold text-moss-ink hover:text-moss-green transition-colors block">+91-9819982899</a>
                   </div>

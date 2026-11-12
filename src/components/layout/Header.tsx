@@ -233,12 +233,12 @@ export const Header: React.FC = () => {
 
             {/* WhatsApp Quick Connect */}
             <a
-              href="https://wa.me/917252000711?text=Hello%20PC%20Agro%2C%20I%20would%20like%20to%20enquire%20about%20solar%20solutions"
+              href="https://wa.me/917252000710?text=Hello%20PC%20Agro%2C%20I%20would%20like%20to%20enquire%20about%20solar%20solutions"
               target="_blank"
               rel="noopener noreferrer"
               className="w-9 h-9 sm:w-10 sm:h-10 rounded-full bg-white/95 hover:bg-fog text-[#25D366] border border-mist-grey/50 flex items-center justify-center transition-all shadow-xs backdrop-blur-md"
-              aria-label="Chat on WhatsApp (+91-7252000711)"
-              title="Chat on WhatsApp (+91-7252000711)"
+              aria-label="Chat on WhatsApp (+91-7252000710)"
+              title="Chat on WhatsApp (+91-7252000710)"
             >
               <MessageCircle size={17} />
             </a>
@@ -336,13 +336,13 @@ export const Header: React.FC = () => {
             </Link>
 
             <a
-              href="https://wa.me/917252000711?text=Hello%20PC%20Agro%2C%20I%20would%20like%20to%20enquire%20about%20solar%20solutions"
+              href="https://wa.me/917252000710?text=Hello%20PC%20Agro%2C%20I%20would%20like%20to%20enquire%20about%20solar%20solutions"
               target="_blank"
               rel="noopener noreferrer"
               className="w-full flex items-center justify-center gap-2 px-5 py-2.5 rounded-full bg-[#25D366]/10 text-[#128C7E] font-semibold text-xs border border-[#25D366]/30 hover:bg-[#25D366]/20 transition-colors"
             >
               <MessageCircle size={15} />
-              <span>WhatsApp: +91-7252000711</span>
+              <span>WhatsApp: +91-7252000710</span>
             </a>
           </div>
         </nav>

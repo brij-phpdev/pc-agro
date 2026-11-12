@@ -235,13 +235,13 @@ export const ShowcaseCarouselAndConsult: React.FC = () => {
             {/* Right Action Hub (5 cols) */}
             <div className="lg:col-span-5 flex flex-col sm:flex-row lg:flex-col gap-3">
               <a
-                href="https://wa.me/917252000711?text=Hello%20PC%20Agro%2C%20I%20would%20like%20to%20schedule%20a%20site%20assessment"
+                href="https://wa.me/917252000710?text=Hello%20PC%20Agro%2C%20I%20would%20like%20to%20schedule%20a%20site%20assessment"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="w-full inline-flex items-center justify-center gap-2 py-3.5 px-6 rounded-full bg-[#25D366] hover:bg-[#20ba5a] text-white font-bold text-xs uppercase tracking-wider shadow-lg transition-all"
               >
                 <MessageCircle size={16} />
-                <span>Direct WhatsApp: +91-7252000711</span>
+                <span>Direct WhatsApp: +91-7252000710</span>
               </a>
 
               <div className="flex items-center gap-3">
